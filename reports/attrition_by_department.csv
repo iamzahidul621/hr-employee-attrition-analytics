@@ -1,0 +1,6 @@
+﻿department,total_employees,employees_left,retained_employees,attrition_rate_pct
+Sales,420,92,328,21.9
+Operations,400,60,340,15.0
+IT,300,42,258,14.0
+HR,160,20,140,12.5
+Finance,220,26,194,11.82

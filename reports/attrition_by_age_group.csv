@@ -1,0 +1,6 @@
+﻿age_group,total_employees,employees_left,retained_employees,attrition_rate_pct
+18–25,220,56,164,25.45
+26–35,520,95,425,18.27
+36–45,400,49,351,12.25
+46–55,260,30,230,11.54
+56+,100,10,90,10.0
